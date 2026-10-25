@@ -124,9 +124,6 @@
         <li>
           <p><url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-conics.html">Conic Sections</url></p>
         </li>
-        <li>
-          <p><url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-quadric-surfaces.html">Quadric Surfaces</url></p>
-        </li>
       </ul>
     </p>
 
@@ -137,6 +134,9 @@
 
     <p>
       <ul>
+        <li>
+          <p><url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-quadric-surfaces.html">Quadric Surfaces</url></p>
+        </li>
         <li>
           <p><url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-fmv-functions.html">Functions of Several Variables</url></p>
         </li>
