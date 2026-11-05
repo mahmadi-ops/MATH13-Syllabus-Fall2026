@@ -226,18 +226,45 @@
       points. The weak first exam simply stops counting.
     </p>
 
+    <p>
+      <alert>Bonus points.</alert> Exam #3 (Friday, November 20) will
+      include an optional bonus question worth <m>6</m> points. It is on
+      four topics from the lecture notes that were already tested on
+      <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/worksheet-exam-2.html">Exam #2</url>:
+      <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-dot-product.html">The Dot Product</url>,
+      <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-cross-product.html">The Cross Product</url>,
+      <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-lines-planes.html">Lines and Planes in Space</url>,
+      and <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-conics.html">Conic Sections</url>.
+      The bonus points are added to your midterm total <em>after</em> the
+      lowest midterm is dropped, so they count no matter which midterm is
+      dropped. Your midterm total cannot go above <m>40/40</m>.
+    </p>
+
+    <p>
+      For example, say your two counted midterms are <m>15/20</m> and
+      <m>17/20</m>, a total of <m>32/40</m>. If you solve the bonus question
+      completely correctly, your midterm total becomes <m>38/40</m>. Or say
+      you score <m>16/20</m> on Exam #1, <m>9/20</m> on Exam #2, and
+      <m>14/20</m> on Exam #3. Exam #2 is dropped, so your counted total is
+      <m>16 + 14 = 30/40</m>. If you solve the bonus question completely
+      correctly, your midterm total becomes <m>36/40</m>, even though Exam #2
+      itself was dropped.
+    </p>
+
     <figure xml:id="figure-grade-calculator">
       <caption>Enter your scores to see your course grade with the lowest
-      midterm dropped. Leave a box empty for an exam you have not taken yet:
-      empty boxes count as <m>0</m>, so the total shown is the lowest the
-      scores you entered can give, and your letter grade appears once all
-      five scores are entered. While the final is still to come, the
-      calculator lists the final exam score each letter grade needs. (In the
-      PDF, scan the code to open the calculator on the course website.)</caption>
+      midterm dropped and any bonus points added. Leave a box empty for an
+      exam you have not taken yet: empty boxes count as <m>0</m>, so the
+      total shown is the lowest the scores you entered can give, and your
+      letter grade appears once the three midterms, the final, and the
+      assignments are entered (the bonus points box is optional). While the final
+      is still to come, the calculator lists the final exam score each letter
+      grade needs. (In the PDF, scan the code to open the calculator on the
+      course website.)</caption>
       <interactive xml:id="interactive-grade-calculator"
                    iframe="grade-calculator.html"
                    preview="grade-calculator-preview.png"
-                   width="100%" aspect="15:16"/>
+                   width="100%" aspect="15:19"/>
     </figure>
   </subsection>
 
