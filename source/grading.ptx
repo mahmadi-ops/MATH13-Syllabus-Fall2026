@@ -228,9 +228,10 @@
 
     <p>
       <alert>Exam #3 can be dropped only if you score at least <m>5/20</m> on it.</alert>
-      A blank or nearly blank Exam #3 counts toward your grade, and the lower
-      of Exams #1 and #2 is dropped instead. This does not apply to an excused
-      absence from Exam #3 arranged with me in advance.
+      If you score below <m>5/20</m> on Exam #3, no midterm is dropped: all three
+      midterms count, out of <m>60</m> points, with no rescaling, and any bonus
+      points are added to that total, up to <m>60</m>. This does not apply to an
+      excused absence from Exam #3 arranged with me in advance.
     </p>
 
     <p>
@@ -260,9 +261,9 @@
 
     <figure xml:id="figure-grade-calculator">
       <caption>Enter your scores to see your course grade with the lowest
-      midterm dropped and any bonus points added. An Exam #3 score below
-      <m>5/20</m> is never dropped, unless you tick the box for an excused
-      absence arranged in advance. Leave a box empty for an
+      midterm dropped and any bonus points added. If your Exam #3 score is
+      below <m>5/20</m>, no midterm is dropped, unless you tick the box for
+      an excused absence arranged in advance. Leave a box empty for an
       exam you have not taken yet: empty boxes count as <m>0</m>, so the
       total shown is the lowest the scores you entered can give, and your
       letter grade appears once the three midterms, the final, and the
