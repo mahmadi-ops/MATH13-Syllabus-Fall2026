@@ -1,4 +1,8 @@
 # This file was automatically generated with PreTeXt 2.49.1.
-# Pinned to 2.53.0 (Sep 2026) to match the pretextbook/pretext:latest image;
-# 2.49.1 fails under its newer libxml2 with "Entity 'entities' not defined".
-pretext == 2.53.0
+# Pinned to 2.57.0 (Dec 2026). Releases up to 2.56.1, the earlier pin 2.53.0
+# included, stop the HTML build with "Unicode strings with encoding
+# declaration are not supported": the Runestone services file they download
+# now begins with an encoding declaration, which they cannot parse.
+# (2.49.1 also fails under the pretextbook/pretext:latest image's newer
+# libxml2 with "Entity 'entities' not defined".)
+pretext == 2.57.0
